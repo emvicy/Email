@@ -1,7 +1,10 @@
 
 # Email
 
-a module for Emvicy2 (2.x) PHP Framework: https://github.com/emvicy/Emvicy/tree/2.x
+A module for Emvicy PHP Framework:
+
+- https://github.com/emvicy/Emvicy/tree/2.x ✔
+- https://github.com/emvicy/Emvicy/tree/3.x ✔
 
 Emails to be sent are processed via Queue.   
 Data type classes are available for composing emails and attachments, which simplify the declaration. 
