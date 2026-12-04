@@ -1,0 +1,7 @@
+./DataType/DTEmail.php
+./DataType/DTEmailResponse.php
+./DataType/DTEmailAttachment.php
+./Model/Worker/EmailNew.php
+./Model/Smtp.php
+./etc/config/Email/config/_datatype.php
+./etc/config/_init.php
