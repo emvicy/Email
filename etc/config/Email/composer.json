@@ -1,5 +1,5 @@
 {
 	"require": {
-		"phpmailer/phpmailer":"v7.4.*"
+		"phpmailer/phpmailer":"v7.5.*"
 	}
 }

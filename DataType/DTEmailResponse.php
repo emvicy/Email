@@ -12,7 +12,7 @@ class DTEmailResponse
 {
 	use TraitDataType;
 
-	public const DTHASH = '2a3a3f06dabf97c82017626b7693b4db';
+	public const DTHASH = '76ac5544abfed919fea69a4728775348';
 
 	/**
 	 * @required true
@@ -75,7 +75,7 @@ class DTEmailResponse
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmailResponse.set_bSuccess.before', $oDTValue);
-		$this->bSuccess = (bool) $oDTValue->get_mValue();
+		$this->bSuccess =  (bool) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -89,7 +89,7 @@ class DTEmailResponse
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmailResponse.set_sMessage.before', $oDTValue);
-		$this->sMessage = (string) $oDTValue->get_mValue();
+		$this->sMessage =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -103,7 +103,7 @@ class DTEmailResponse
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmailResponse.set_oException.before', $oDTValue);
-		$this->oException = $oDTValue->get_mValue();
+		$this->oException =  $oDTValue->get_mValue() ;
 
 		return $this;
 	}

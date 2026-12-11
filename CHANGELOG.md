@@ -11,6 +11,18 @@
 
 ## [Released]
 
+### [2.1] - 2026-12-11, https://github.com/emvicy/Email/releases/tag/2.1
+
+**changed**
+
+- `etc/config/Email/composer.json`: "phpmailer/phpmailer":"v7.4.*" => to => "phpmailer/phpmailer":"v7.5.**"
+
+**removed**
+
+- `etc/config/Email/composer.lock`
+
+---
+
 ### [2.0.0] - 2026-12-04, https://github.com/emvicy/Email/releases/tag/2.0.0
 
 **changed**

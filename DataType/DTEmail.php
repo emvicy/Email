@@ -12,7 +12,7 @@ class DTEmail
 {
 	use TraitDataType;
 
-	public const DTHASH = 'bfc31dd82ba7154d3c0c008f2d5fc3ea';
+	public const DTHASH = '592da68650eb36c304848d40d7890acc';
 
 	/**
 	 * @required true
@@ -103,7 +103,7 @@ class DTEmail
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_subject.before', $oDTValue);
-		$this->subject = (string) $oDTValue->get_mValue();
+		$this->subject =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -118,7 +118,7 @@ class DTEmail
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_recipientMailAdresses.before', $oDTValue);
 
-		$this->recipientMailAdresses = $mValue;
+		$this->recipientMailAdresses =  $mValue ;
 
 		return $this;
 	}
@@ -147,7 +147,7 @@ class DTEmail
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_text.before', $oDTValue);
-		$this->text = (string) $oDTValue->get_mValue();
+		$this->text =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -161,7 +161,7 @@ class DTEmail
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_html.before', $oDTValue);
-		$this->html = (string) $oDTValue->get_mValue();
+		$this->html =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -175,7 +175,7 @@ class DTEmail
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_senderMail.before', $oDTValue);
-		$this->senderMail = (string) $oDTValue->get_mValue();
+		$this->senderMail =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -189,7 +189,7 @@ class DTEmail
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmail.set_senderName.before', $oDTValue);
-		$this->senderName = (string) $oDTValue->get_mValue();
+		$this->senderName =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -214,7 +214,7 @@ class DTEmail
             }
         }
 
-		$this->aAttachment = $mValue;
+		$this->aAttachment =  $mValue ;
 
 		return $this;
 	}

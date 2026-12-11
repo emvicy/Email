@@ -12,7 +12,7 @@ class DTEmailAttachment
 {
 	use TraitDataType;
 
-	public const DTHASH = '6f482d927bafbf82e9c290657eb5c7df';
+	public const DTHASH = '6c29a87a6ebc09340ec1d9b6ff0321b9';
 
 	/**
 	 * @required false
@@ -68,7 +68,7 @@ class DTEmailAttachment
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmailAttachment.set_name.before', $oDTValue);
-		$this->name = $oDTValue->get_mValue();
+		$this->name =  $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -82,7 +82,7 @@ class DTEmailAttachment
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTEmailAttachment.set_file.before', $oDTValue);
-		$this->file = $oDTValue->get_mValue();
+		$this->file =  $oDTValue->get_mValue() ;
 
 		return $this;
 	}
