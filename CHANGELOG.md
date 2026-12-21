@@ -1,6 +1,9 @@
 # Changelog
 
 **added**
+
+- `etc/config/Email/config/_queue.php`
+
 **changed**    
 **deprecated**
 **removed**  

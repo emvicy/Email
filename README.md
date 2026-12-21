@@ -89,7 +89,14 @@ Queue::push(
 
 **Queue / Worker**
 
-add worker to your primary module queue/worker config  
+simply add this line beneath your primary module queue/worker config.
+~~~php
+require_once $aConfig['MVC_MODULES_DIR'] . '/Email/etc/config/Email/config/_queue.php';
+~~~
+
+_or..._  
+
+add worker to your primary module queue/worker config by hand  
 _(replace `'Foo'` by your primary module name)_
 
 ~~~php
